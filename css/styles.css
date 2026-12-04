@@ -196,6 +196,16 @@ p  { margin: 0 0 1em; }
   margin-bottom: 16px;
 }
 .feature h3 { font-size: 1.5rem; }
+.rating { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.g-badge {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: #fff;
+}
+.g-badge img { width: 28px; height: auto; }
 .stars { display: flex; gap: 6px; }
 .stars svg { width: 30px; height: 30px; fill: var(--gold); }
 
@@ -489,6 +499,7 @@ input::placeholder, textarea::placeholder { color: #A5A2A0; }
   .grid-3 { grid-template-columns: repeat(3, 1fr); }
   .grid-4, .pilot-steps { grid-template-columns: 1fr 1fr; }
   .feature { grid-template-columns: auto 1fr; align-items: center; gap: 32px; padding: 34px 36px; }
+  .rating { align-items: center; }
   .form-card { padding: 34px; }
 }
 
