@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tilín | Avisador de mesa para bares y restaurantes</title>
+  <meta name="description" content="Tus clientes llaman. Tu equipo llega antes. Tilín es un avisador de mesa para bares y restaurantes. Únete al piloto gratuito en Santiago y Galicia.">
+  <meta name="theme-color" content="#1B1B1F">
+
+  <!-- Open Graph / social preview (update URLs when the custom domain is ready) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="Tilín">
+  <meta property="og:title" content="Tilín | Tus clientes llaman. Tu equipo llega antes.">
+  <meta property="og:description" content="Avisador de mesa para bares y restaurantes. Únete al piloto gratuito en Santiago y Galicia.">
+  <meta property="og:url" content="https://miguel-sergio.github.io/tilin-web/">
+  <meta property="og:image" content="https://miguel-sergio.github.io/tilin-web/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Avisador de mesa Tilín sobre la mesa de un bar">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+
+  <!-- Fonts: Nunito (headings) and DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Nunito:wght@800;900&display=swap" rel="stylesheet">
+
+  <link rel="preload" as="image" href="img/emisor-640.webp" imagesrcset="img/emisor-640.webp 640w, img/emisor-1024.webp 1024w" imagesizes="(min-width: 900px) 45vw, 100vw">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+</head>
+<body>
+
+  <!-- Sticky header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="wordmark wordmark-sm" aria-label="Tilín, inicio">til<span class="accent">í</span>n</a>
+      <a href="#piloto" class="btn btn-primary btn-sm">Únete al piloto</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- 1. Hero -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow eyebrow-light">Avisador de mesa para bares y restaurantes</p>
+          <p class="wordmark wordmark-xl" aria-hidden="true">til<span class="accent">í</span>n</p>
+          <h1>Tus clientes llaman. Tu equipo llega antes.</h1>
+          <p class="lead">El cliente avisa desde su mesa, el camarero lo ve en su reloj y tú ves cómo mejora tu servicio cada mes.</p>
+          <div class="hero-actions">
+            <a href="#piloto" class="btn btn-primary">Únete al piloto</a>
+            <a href="#como-funciona" class="btn btn-ghost">Cómo funciona</a>
+          </div>
+          <p class="hero-note">Piloto gratis de una semana en Santiago y Galicia.</p>
+        </div>
+        <div class="hero-media">
+          <img src="img/emisor-640.webp"
+               srcset="img/emisor-640.webp 640w, img/emisor-1024.webp 1024w"
+               sizes="(min-width: 900px) 45vw, 100vw"
+               width="640" height="800"
+               alt="Avisador de mesa Tilín con las opciones Atención y Cuenta y la zona para dejar una reseña en Google"
+               fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Problem -->
+    <section class="section section-light" aria-labelledby="problema-title">
+      <div class="container">
+        <p class="eyebrow">El problema</p>
+        <h2 id="problema-title">¿Cuántas veces un cliente levanta la mano y nadie le ve?</h2>
+        <div class="grid-3">
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            <h3>Esperan para pedir o pagar</h3>
+            <p>En hora punta el camarero no puede mirar todas las mesas a la vez.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+            <h3>La mesa tarda más en rotar</h3>
+            <p>Cada minuto esperando la cuenta es un minuto sin sentar a otro cliente.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>
+            <h3>Y lo cuentan en Google</h3>
+            <p>La espera es de lo primero que sale en una mala reseña. Y la gente elige dónde ir por las reseñas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. How it works -->
+    <section id="como-funciona" class="section section-sand" aria-labelledby="como-title">
+      <div class="container">
+        <p class="eyebrow">Cómo funciona</p>
+        <h2 id="como-title">Tres pasos, sin cambiar tu forma de trabajar</h2>
+        <div class="how-grid">
+          <ol class="steps">
+            <li class="step">
+              <span class="step-num">1</span>
+              <div>
+                <h3>El cliente pulsa</h3>
+                <p>Atención o Cuenta, desde el avisador de su mesa.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">2</span>
+              <div>
+                <h3>El camarero lo ve</h3>
+                <p>En su reloj sale la mesa y lo que necesita. Sin ruidos ni vibraciones.</p>
+              </div>
+            </li>
+            <li class="step">
+              <span class="step-num">3</span>
+              <div>
+                <h3>Queda registrado</h3>
+                <p>Cada llamada y su tiempo de respuesta, en tu panel.</p>
+              </div>
+            </li>
+          </ol>
+          <figure class="how-media">
+            <img src="img/reloj-480.webp"
+                 srcset="img/reloj-480.webp 480w, img/reloj-800.webp 800w"
+                 sizes="(min-width: 900px) 380px, 90vw"
+                 width="480" height="600" loading="lazy"
+                 alt="Reloj del camarero mostrando Mesa 7, Cuenta">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Benefits -->
+    <section class="section section-light" aria-labelledby="beneficios-title">
+      <div class="container">
+        <p class="eyebrow">Lo que gana tu local</p>
+        <h2 id="beneficios-title">Mejor servicio, más reseñas, más negocio</h2>
+
+        <article class="card card-dark feature">
+          <div class="stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 3l2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3l-5.6 2.9 1.1-6.2L3 9.6l6.2-.9z"/></svg>
+          </div>
+          <div>
+            <h3>Más reseñas positivas en Google</h3>
+            <p>El avisador tiene una zona NFC. El cliente contento acerca el móvil y deja su reseña en un segundo, sin buscar nada.</p>
+          </div>
+        </article>
+
+        <div class="grid-4">
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg>
+            <h3>Más rotación de mesas</h3>
+            <p>La cuenta llega antes y la mesa se libera.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V9M19 20V4"/></svg>
+            <h3>Más ventas por turno</h3>
+            <p>Más mesas servidas en el mismo tiempo.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5a4.5 4.5 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg>
+            <h3>Camareros con menos estrés</h3>
+            <p>Van donde los llaman, sin vigilar la sala.</p>
+          </article>
+          <article class="card">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6.5 6.5 0 0 1 3.5 6"/></svg>
+            <h3>Plantilla ajustada a la demanda</h3>
+            <p>Refuerza solo cuando los datos lo piden.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Dashboard and monthly report -->
+    <section class="section section-sand" aria-labelledby="panel-title">
+      <div class="container">
+        <p class="eyebrow">Panel e informe mensual</p>
+        <h2 id="panel-title">No es otro timbre</h2>
+        <p class="section-intro">Tilín te da los datos de tu servicio y te ayuda a mejorarlo cada mes.</p>
+
+        <div class="grid-2">
+          <article class="card">
+            <p class="card-tag">El día a día</p>
+            <h3>Panel</h3>
+            <p>Para seguir la jornada. Tiempo de respuesta, horas punta, mesas que más llaman y batería de cada avisador.</p>
+          </article>
+          <article class="card">
+            <p class="card-tag">La evolución</p>
+            <h3>Informe mensual</h3>
+            <p>Cada mes te enviamos cómo ha ido tu servicio, con conclusiones y propuestas concretas. Para las decisiones de fondo.</p>
+          </article>
+        </div>
+
+        <!-- Dashboard carousel: centre slide sharp, side slides blurred behind. Circular. -->
+        <figure class="panel-media">
+          <div class="carousel" id="panel-carousel" aria-roledescription="carrusel" aria-label="Vistas del panel" tabindex="0">
+            <a class="carousel-slide" draggable="false" href="img/panel-resumen-1400.webp" target="_blank" rel="noopener"
+               role="group" aria-roledescription="imagen" aria-label="Resumen, 1 de 3" data-label="Resumen">
+              <img src="img/panel-resumen-800.webp"
+                   srcset="img/panel-resumen-800.webp 800w, img/panel-resumen-1400.webp 1400w"
+                   sizes="(min-width: 1000px) 760px, 86vw"
+                   width="800" height="397" loading="lazy" draggable="false"
+                   alt="Panel de Tilín, vista Resumen: llamadas registradas, tiempo medio y evolución por horas">
+            </a>
+            <a class="carousel-slide" draggable="false" href="img/panel-analitica-1400.webp" target="_blank" rel="noopener"
+               role="group" aria-roledescription="imagen" aria-label="Analítica, 2 de 3" data-label="Analítica">
+              <img src="img/panel-analitica-800.webp"
+                   srcset="img/panel-analitica-800.webp 800w, img/panel-analitica-1400.webp 1400w"
+                   sizes="(min-width: 1000px) 760px, 86vw"
+                   width="800" height="397" loading="lazy" draggable="false"
+                   alt="Panel de Tilín, vista Analítica: actividad por mesa y horas de mayor demanda">
+            </a>
+            <a class="carousel-slide" draggable="false" href="img/panel-dispositivos-1400.webp" target="_blank" rel="noopener"
+               role="group" aria-roledescription="imagen" aria-label="Dispositivos, 3 de 3" data-label="Dispositivos">
+              <img src="img/panel-dispositivos-800.webp"
+                   srcset="img/panel-dispositivos-800.webp 800w, img/panel-dispositivos-1400.webp 1400w"
+                   sizes="(min-width: 1000px) 760px, 86vw"
+                   width="800" height="397" loading="lazy" draggable="false"
+                   alt="Panel de Tilín, vista Dispositivos: relojes y batería de cada avisador">
+            </a>
+            <button type="button" class="carousel-arrow carousel-prev" aria-label="Vista anterior">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
+            </button>
+            <button type="button" class="carousel-arrow carousel-next" aria-label="Vista siguiente">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="carousel-dots">
+            <button type="button" class="carousel-dot" aria-label="Ver Resumen"></button>
+            <button type="button" class="carousel-dot" aria-label="Ver Analítica"></button>
+            <button type="button" class="carousel-dot" aria-label="Ver Dispositivos"></button>
+          </div>
+          <figcaption><strong class="carousel-label" aria-live="polite">Resumen</strong>. Datos de demostración. Pulsa la imagen para verla en grande.</figcaption>
+        </figure>
+
+        <p class="support-line">
+          <svg class="icon icon-inline" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg>
+          Con soporte cercano, desde Galicia.
+        </p>
+      </div>
+    </section>
+
+    <!-- 6. In development -->
+    <section class="section section-light" aria-labelledby="desarrollo-title">
+      <div class="container">
+        <p class="eyebrow">En desarrollo</p>
+        <h2 id="desarrollo-title">Lo estamos construyendo con locales como el tuyo</h2>
+        <p class="section-intro">Tilín está en fase de prototipo. Buscamos bares, cafeterías y restaurantes de Santiago y Galicia para probarlo gratis una semana. Aún no hay fecha: te avisamos cuando esté listo.</p>
+
+        <!-- Prototype photo: save it as img/prototipo-800.webp (800 px wide) and uncomment this block.
+        <figure class="proto-media">
+          <img src="img/prototipo-800.webp" width="800" height="600" loading="lazy"
+               alt="Prototipo del avisador de mesa Tilín">
+        </figure>
+        -->
+
+        <ol class="pilot-steps">
+          <li class="card">
+            <span class="step-num">1</span>
+            <h3>Una semana gratis</h3>
+            <p>Instalamos los avisadores y el reloj en tu local.</p>
+          </li>
+          <li class="card">
+            <span class="step-num">2</span>
+            <h3>Tu opinión</h3>
+            <p>Nos devuelves el equipo y nos cuentas qué mejorar.</p>
+          </li>
+          <li class="card">
+            <span class="step-num">3</span>
+            <h3>Versión final</h3>
+            <p>Fabricamos el producto con lo aprendido.</p>
+          </li>
+          <li class="card">
+            <span class="step-num">4</span>
+            <h3>Acceso preferente</h3>
+            <p>De los primeros en tenerlo, con condiciones especiales.</p>
+          </li>
+        </ol>
+
+        <div class="center">
+          <a href="#piloto" class="btn btn-primary">Quiero probarlo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Waitlist form -->
+    <section id="piloto" class="section section-dark" aria-labelledby="form-title">
+      <div class="container form-wrap">
+        <div class="form-head">
+          <p class="eyebrow eyebrow-light">Programa piloto</p>
+          <h2 id="form-title">Apúntate a la lista de espera</h2>
+          <p class="section-intro">Déjanos tus datos y te contactamos cuando haya equipos para tu local. Sin compromiso.</p>
+        </div>
+
+        <div class="form-card">
+          <form id="waitlist-form" novalidate>
+            <div class="field">
+              <label for="local">Nombre del local <span class="req" aria-hidden="true">*</span></label>
+              <input id="local" name="local" type="text" autocomplete="organization" required maxlength="120">
+            </div>
+
+            <div class="field">
+              <label for="nombre">Tu nombre y cargo</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" placeholder="Ejemplo: Ana, encargada" maxlength="120">
+            </div>
+
+            <div class="field">
+              <label for="zona">Ciudad o zona <span class="req" aria-hidden="true">*</span></label>
+              <input id="zona" name="zona" type="text" autocomplete="address-level2" placeholder="Ejemplo: Santiago, zona vieja" required maxlength="120">
+            </div>
+
+            <fieldset class="field">
+              <legend>Número de mesas</legend>
+              <div class="row-2">
+                <div>
+                  <label for="mesas_interior" class="sublabel">Interior</label>
+                  <input id="mesas_interior" name="mesas_interior" type="number" inputmode="numeric" min="0" max="500" step="1">
+                </div>
+                <div>
+                  <label for="mesas_terraza" class="sublabel">Terraza</label>
+                  <input id="mesas_terraza" name="mesas_terraza" type="number" inputmode="numeric" min="0" max="500" step="1">
+                </div>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="contacto">Teléfono o email <span class="req" aria-hidden="true">*</span></label>
+              <input id="contacto" name="contacto" type="text" autocomplete="email" required maxlength="120">
+            </div>
+
+            <fieldset class="field">
+              <legend>¿Te gustaría probar Tilín gratis una semana?</legend>
+              <div class="choice-group">
+                <label class="choice"><input type="radio" name="probar" value="Sí" checked><span>Sí</span></label>
+                <label class="choice"><input type="radio" name="probar" value="Quizás más adelante"><span>Quizás más adelante</span></label>
+              </div>
+            </fieldset>
+
+            <div class="field">
+              <label for="atasco">¿Qué es lo que más se atasca en tu local en hora punta?</label>
+              <textarea id="atasco" name="atasco" rows="3" maxlength="1000"></textarea>
+            </div>
+
+            <!-- Honeypot field for bots. Humans never see it. -->
+            <div class="hp" aria-hidden="true">
+              <label for="website">No rellenar</label>
+              <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label class="consent">
+                <input id="consent" name="consent" type="checkbox" value="si" required>
+                <span>Acepto que Tilín me contacte sobre el piloto. Más información en la <a href="privacidad.html">política de privacidad</a>. <span class="req" aria-hidden="true">*</span></span>
+              </label>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">Apuntarme</button>
+            <p class="form-hint"><span class="req">*</span> Campos obligatorios</p>
+          </form>
+
+          <div class="form-success" id="form-success" role="status" tabindex="-1" hidden>
+            <svg class="icon icon-success" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/></svg>
+            <h3>¡Gracias! Ya estás en la lista.</h3>
+            <p>Te contactaremos cuando el piloto esté listo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="wordmark wordmark-md">til<span class="accent">í</span>n</p>
+        <p class="footer-tag">Avisador de mesa para bares y restaurantes. Desde Galicia.</p>
+      </div>
+      <div class="footer-contact">
+        <p class="footer-name">Miguel Sergio García</p>
+        <p><a href="mailto:miguelsergiotech@gmail.com">miguelsergiotech@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/tilin.hosteleria/" target="_blank" rel="noopener">Instagram @tilin.hosteleria</a></p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <a href="privacidad.html">Política de privacidad</a>
+      <span>© 2026 Tilín</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js?v=3" defer></script>
+</body>
+</html>
